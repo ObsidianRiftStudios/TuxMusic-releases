@@ -1,0 +1,147 @@
+# TuxMusic
+
+**Your Music. Your Library. Your Way.**
+
+![Version](https://img.shields.io/badge/version-1.0.0-blue) ![Platform](https://img.shields.io/badge/platform-Debian%2013-A81D33) ![Distribution](https://img.shields.io/badge/distribution-closed%20source-555555) ![Price](https://img.shields.io/badge/personal%20use-free-2e8b57) ![Rust](https://img.shields.io/badge/built%20with-Rust-orange)
+
+**[Download TuxMusic](https://github.com/ObsidianRiftStudios/TuxMusic-releases/releases)** · [Obsidian Rift Studios](https://obsidianrift.net/) · [Support](mailto:support@obsidianrift.net)
+
+TuxMusic is a comprehensive music player and library manager built in Rust for Linux. Designed for music enthusiasts, collectors and listeners who want more control over their digital music collections, it brings advanced library management, high-fidelity playback, audio analysis and a highly customizable listening experience together in one application.
+
+Whether your collection lives on your desktop, a NAS or a network share, TuxMusic helps you discover, organize, improve and enjoy it. Your library database and audio analysis are handled locally, with optional online integrations for metadata, lyrics, radio and scrobbling.
+
+## Highlights
+
+| Feature | What it brings to your listening experience |
+| --- | --- |
+| High-fidelity audio | Bit-Perfect and other playback modes, PipeWire and exclusive ALSA output, and a configurable DSP chain. |
+| Powerful music library | Live local and network library indexing, advanced searches, smart lists and optional TuxQuery integration. |
+| Truth Check | Identify potentially fake lossless, upsampled or padded audio using quality analysis and spectrograms. |
+| Music Galaxy | Explore your collection through sound-based relationships and discover similar tracks. |
+| Whole-home audio | Play to DLNA devices, serve your library, and control playback from a phone browser. |
+| Personalization | 17 built-in skins, 16 built-in visualizers, custom layouts and a full-screen Jukebox. |
+
+## Features
+
+### Music library and discovery
+
+- Scan local folders and SMB/NFS network shares, with live updates as files change. Optional [TuxQuery](https://github.com/ObsidianRiftStudios/TuxQuery-releases) integration accelerates scanning and helps detect changes on network shares.
+- Browse by artist, album, genre, year, folder, rating and recently added, using album and track views, a Column Browser or a Thumbnail Browser.
+- Customize, reorder and resize columns, with per-view settings and multi-level sorting.
+- Use advanced searches and search operators such as `rating:`, `plays:`, `lastplayed:` and `truth:suspect`, plus search history, saved searches and rule-based smart lists.
+- Create playlists, reorder Now Playing by dragging tracks, and stop playback after the current track.
+- Track ratings, favorites, play counts, last-played dates and listening history. Plays are counted after one quarter of a track.
+- Review library statistics, find duplicates and missing artwork, check existing artwork and safely remove missing-file entries.
+- Exclude selected files and folders, drag music into the player, or open tracks directly from your file manager.
+
+### High-fidelity playback and audio control
+
+- Five playback modes: Standard, High Fidelity, Bit-Perfect, Enhanced DSP and Custom.
+- PipeWire output or exclusive hardware access through ALSA.
+- Configurable 10- or 18-band equalizer with custom presets, live EQ curve and spectrum, peak meters, preamp, automatic headroom and optional linear-phase processing.
+- ReplayGain track, album and smart leveling; crossfade; headphone crossfeed; balance; mono; tempo and pitch controls; silence skipping.
+- Signal Path window to inspect the processing applied between the source and audio output.
+- Internet radio with a station directory and saved stations, plus rule-based Auto-DJ.
+
+### Audio formats
+
+Built-in playback supports common formats including FLAC, MP3, AAC, M4A, Ogg, Opus, WAV and AIFF. Installing optional FFmpeg extends playback support to formats including WMA, WavPack, APE and DSD.
+
+### Metadata, artwork and lyrics
+
+- Edit tags directly in the track list or in the full tag editor, including multiple picture types, lyrics and additional fields.
+- Retrieve metadata from MusicBrainz, artwork from Cover Art Archive (up to 1200 px), lyrics from LRCLIB and optional Discogs metadata using your own token.
+- Batch-tag files using filenames and common naming patterns.
+- Display embedded lyrics, external `.lrc` files or LRCLIB lyrics, with synchronized scrolling when timing information is available.
+- View artist images and biographies from Wikipedia.
+- Analyze volume and write ReplayGain 2.0 tags; explore a Moodbar-style colored wavebar.
+
+### Audio quality and file organization
+
+- **Truth Check:** inspect lossless audio for signs of lossy sources, upsampling or padding, with spectrograms for further review. Analysis results are indicators, not definitive proof of a recording's provenance.
+- **Music Galaxy:** map tracks by sound, explore paths through your collection and find similar songs.
+- **Organize Files and Convert:** move, rename and convert tracks using your own naming patterns.
+- **Incoming folder:** an opt-in workflow that analyzes new lossless files, extracts ZIP archives, adds volume tags, organizes music, holds back duplicates and provides undo support.
+
+### Make TuxMusic your own
+
+- 17 built-in skins, including light and high-contrast options, plus custom skin packs with images and configuration files.
+- Skins can customize panels, controls, visual effects, audio visualizations and the Jukebox cabinet.
+- Clickable Wavebar, 16 built-in visualizers and support for custom shader-based visualizers.
+- Rearrange panels, use floating windows, save layouts and switch among full, compact and mini player sizes.
+- Customize fonts, text sizes and logos, including seasonal holiday artwork.
+
+### Jukebox
+
+Turn your music library into a full-screen interactive Jukebox on any display. Create and share custom song-card designs, generate random mix pages by decade, year, genre or artist, and select music with numbered buttons. Guest mode lets visitors choose songs while restricting access to other player functions.
+
+### Audio CDs
+
+Play audio CDs directly or rip them to ten supported formats. Choose careful or fast reading, retrieve disc metadata from MusicBrainz, define filename patterns, calculate ReplayGain during ripping and optionally create a single-file rip with a cue sheet. A completion sound lets you know when ripping finishes.
+
+### Audiobooks and podcasts
+
+- **Audiobooks:** separate audiobook folders, series grouping, chapters, variable playback speed, sleep timer, bookmarks and progress tracking.
+- **Podcasts:** directory search, subscriptions, streaming and downloading, configurable skip intervals, variable speed, automatic downloads and OPML import/export.
+
+### Music throughout your home
+
+- Discover and play to UPnP AV/DLNA speakers, receivers and televisions, with per-device format selection, volume, artwork, playback information and Up Next.
+- Run a media server to let compatible devices browse and search your library. Monitor transfers, review recent activity and stop or block devices.
+- Convert audio as it is sent, including FLAC, WAV, MP3 at 320 kbit/s or a format suited to the receiving device.
+- Use **Phone Remote** to control playback, search and queue tracks from a phone's browser, connected via QR code without a separate app.
+- **Send to Device** copies music to MTP phones, memory cards, USB drives, folders or a phone browser over Wi-Fi, with optional conversion, artwork, lyrics and playlists.
+- Play another TuxMusic library over the network and discover/connect SMB and NFS shares from inside the application.
+
+### Linux desktop integration
+
+- MPRIS desktop controls and widgets; configurable hotkeys and KDE system-wide shortcuts.
+- System tray, close-to-tray, track notifications, file-type handling and an option to make TuxMusic the default music player.
+- Optional ListenBrainz and Last.fm scrobbling, with queued plays retained until they can be sent.
+- Searchable built-in help (`F1`) with current hotkeys and a Message Log for troubleshooting.
+
+Command-line playback controls:
+
+```bash
+tuxmusic --play-pause
+tuxmusic --next
+tuxmusic --previous
+tuxmusic --stop
+```
+
+## Download and installation
+
+TuxMusic 1.0.0 is the initial release. The Debian package targets Debian 13 and similar environments. Development and use have included KDE Plasma under Wayland on Debian 13; compatibility with other distributions and desktop environments has not been established here.
+
+1. Visit the [GitHub Releases page](https://github.com/ObsidianRiftStudios/TuxMusic-releases/releases).
+2. Download the `.deb` package for version 1.0.0.
+3. Open a terminal in the download directory and install it using APT, substituting the actual downloaded filename below:
+
+```bash
+sudo apt install ./<downloaded-package>.deb
+```
+
+Launch TuxMusic from your desktop application menu or run `tuxmusic` in a terminal. Press `F1` to open the built-in help guide.
+
+For additional codec support, optionally install FFmpeg:
+
+```bash
+sudo apt install ffmpeg
+```
+
+## Privacy and online services
+
+Your music library, audio analysis and listening history are managed on your computer. Online features communicate with the services you choose to use, including metadata and lyrics providers, Internet radio and optional scrobbling services. Enabling scrobbling shares listening activity with the selected provider. Network sharing and remote-control features allow access from compatible devices on your network when configured.
+
+## License and availability
+
+TuxMusic is proprietary, closed-source software developed by Obsidian Rift Studios and is free for personal use. This repository distributes release binaries and does not contain the application's source code. Free access does not imply an open-source license. Refer to any license terms accompanying the distributed package for permitted use.
+
+## Support and feedback
+
+For bug reports, feature requests and general questions, contact [support@obsidianrift.net](mailto:support@obsidianrift.net). When reporting a problem, include the TuxMusic version, Linux distribution, desktop environment, steps to reproduce and relevant Message Log details. Remove any private information before sharing logs.
+
+---
+
+Developed by **[Obsidian Rift Studios](https://obsidianrift.net/)**  
+*Forged in Code. Built to Perform.*
