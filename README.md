@@ -2,7 +2,11 @@
 
 **Your Music. Your Library. Your Way.**
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue) ![Platform](https://img.shields.io/badge/platform-Debian%2013-A81D33) ![Distribution](https://img.shields.io/badge/distribution-closed%20source-555555) ![Price](https://img.shields.io/badge/personal%20use-free-2e8b57) ![Rust](https://img.shields.io/badge/built%20with-Rust-orange)
+![Rust](https://img.shields.io/badge/Written%20in-Rust-orange?logo=rust&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Linux-blue?logo=linux&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-13-A81D33?logo=debian&logoColor=white)
+![License](https://img.shields.io/badge/License-Free%20for%20personal%20use-green)
+![Downloads](https://img.shields.io/github/downloads/ObsidianRiftStudios/TuxMusic-releases/total?label=Downloads)
 
 **[Download TuxMusic](https://github.com/ObsidianRiftStudios/TuxMusic-releases/releases)** · [Obsidian Rift Studios](https://obsidianrift.net/) · [Support](mailto:support@obsidianrift.net)
 
