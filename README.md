@@ -1,5 +1,9 @@
 # TuxMusic
 
+<p align="center">
+  <img src="tuxmusic.png" alt="TuxMusic logo" width="280">
+</p>
+
 **Your Music. Your Library. Your Way.**
 
 ![Rust](https://img.shields.io/badge/Written%20in-Rust-orange?logo=rust&logoColor=white)
