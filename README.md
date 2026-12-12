@@ -19,6 +19,8 @@ Whether your collection lives on your desktop, a NAS or a network share, TuxMusi
 | Feature | What it brings to your listening experience |
 | --- | --- |
 | High-fidelity audio | Bit-Perfect and other playback modes, PipeWire and exclusive ALSA output, and a configurable DSP chain. |
+| **Signal Path** | See exactly how your audio is processed from source to output, with a clear view of the signal chain for high-fidelity and bit-perfect listening. |
+| **18-band equalizer** | Fine-tune your sound with selectable 10- or 18-band EQ, custom presets, live frequency response and spectrum displays, peak meters, automatic headroom and optional linear-phase processing. |
 | Powerful music library | Live local and network library indexing, advanced searches, smart lists and optional TuxQuery integration. |
 | Truth Check | Identify potentially fake lossless, upsampled or padded audio using quality analysis and spectrograms. |
 | Music Galaxy | Explore your collection through sound-based relationships and discover similar tracks. |
