@@ -18,6 +18,12 @@ TuxMusic is a comprehensive music player and library manager built in Rust for L
 
 Whether your collection lives on your desktop, a NAS or a network share, TuxMusic helps you discover, organize, improve and enjoy it. Your library database and audio analysis are handled locally, with optional online integrations for metadata, lyrics, radio and scrobbling.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/now_playing.png"><img src="screenshots/now_playing.png" alt="TuxMusic — Now Playing" width="700"></a>
+</p>
+
+<p align="center"><sub>TuxMusic — Now Playing — click to view full size.</sub></p>
+
 ## Highlights
 
 | Feature | What it brings to your listening experience |
@@ -44,6 +50,13 @@ Whether your collection lives on your desktop, a NAS or a network share, TuxMusi
 - Review library statistics, find duplicates and missing artwork, check existing artwork and safely remove missing-file entries.
 - Exclude selected files and folders, drag music into the player, or open tracks directly from your file manager.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/advanced_search.png"><img src="screenshots/advanced_search.png" alt="Advanced search" width="340"></a>
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/track_context.png"><img src="screenshots/track_context.png" alt="Track context menu" width="340"></a>
+</p>
+
+<p align="center"><sub>Advanced search &nbsp;·&nbsp; Track context menu — click to view full size.</sub></p>
+
 ### High-fidelity playback and audio control
 
 - Five playback modes: Standard, High Fidelity, Bit-Perfect, Enhanced DSP and Custom.
@@ -53,9 +66,22 @@ Whether your collection lives on your desktop, a NAS or a network share, TuxMusi
 - Signal Path window to inspect the processing applied between the source and audio output.
 - Internet radio with a station directory and saved stations, plus rule-based Auto-DJ.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/signal_path.png"><img src="screenshots/signal_path.png" alt="Signal Path" width="340"></a>
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/18-band_eq.png"><img src="screenshots/18-band_eq.png" alt="18-band equalizer" width="340"></a>
+</p>
+
+<p align="center"><sub>Signal Path &nbsp;·&nbsp; 18-band equalizer — click to view full size.</sub></p>
+
 ### Audio formats
 
 Built-in playback supports common formats including FLAC, MP3, AAC, M4A, Ogg, Opus, WAV and AIFF. Installing optional FFmpeg extends playback support to formats including WMA, WavPack, APE and DSD.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/radio.png"><img src="screenshots/radio.png" alt="Internet radio" width="480"></a>
+</p>
+
+<p align="center"><sub>Internet radio — click to view full size.</sub></p>
 
 ### Metadata, artwork and lyrics
 
@@ -66,12 +92,24 @@ Built-in playback supports common formats including FLAC, MP3, AAC, M4A, Ogg, Op
 - View artist images and biographies from Wikipedia.
 - Analyze volume and write ReplayGain 2.0 tags; explore a Moodbar-style colored wavebar.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/tag_editor.png"><img src="screenshots/tag_editor.png" alt="Tag editor" width="480"></a>
+</p>
+
+<p align="center"><sub>Tag editor — click to view full size.</sub></p>
+
 ### Audio quality and file organization
 
 - **Truth Check:** inspect lossless audio for signs of lossy sources, upsampling or padding, with spectrograms for further review. Analysis results are indicators, not definitive proof of a recording's provenance.
 - **Music Galaxy:** map tracks by sound, explore paths through your collection and find similar songs.
 - **Organize Files and Convert:** move, rename and convert tracks using your own naming patterns.
 - **Incoming folder:** an opt-in workflow that analyzes new lossless files, extracts ZIP archives, adds volume tags, organizes music, holds back duplicates and provides undo support.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/truth_check.png"><img src="screenshots/truth_check.png" alt="Truth Check" width="480"></a>
+</p>
+
+<p align="center"><sub>Truth Check — click to view full size.</sub></p>
 
 ### Make TuxMusic your own
 
@@ -85,14 +123,33 @@ Built-in playback supports common formats including FLAC, MP3, AAC, M4A, Ogg, Op
 
 Turn your music library into a full-screen interactive Jukebox on any display. Create and share custom song-card designs, generate random mix pages by decade, year, genre or artist, and select music with numbered buttons. Guest mode lets visitors choose songs while restricting access to other player functions.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/jukebox.png"><img src="screenshots/jukebox.png" alt="Jukebox" width="340"></a>
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/jukebox_full.png"><img src="screenshots/jukebox_full.png" alt="Full-screen Jukebox" width="340"></a>
+</p>
+
+<p align="center"><sub>Jukebox &nbsp;·&nbsp; Full-screen Jukebox — click to view full size.</sub></p>
+
 ### Audio CDs
 
 Play audio CDs directly or rip them to ten supported formats. Choose careful or fast reading, retrieve disc metadata from MusicBrainz, define filename patterns, calculate ReplayGain during ripping and optionally create a single-file rip with a cue sheet. A completion sound lets you know when ripping finishes.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/audio_cd.png"><img src="screenshots/audio_cd.png" alt="Audio CD playback and ripping" width="480"></a>
+</p>
+
+<p align="center"><sub>Audio CD playback and ripping — click to view full size.</sub></p>
 
 ### Audiobooks and podcasts
 
 - **Audiobooks:** separate audiobook folders, series grouping, chapters, variable playback speed, sleep timer, bookmarks and progress tracking.
 - **Podcasts:** directory search, subscriptions, streaming and downloading, configurable skip intervals, variable speed, automatic downloads and OPML import/export.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/podcast.png"><img src="screenshots/podcast.png" alt="Podcasts" width="480"></a>
+</p>
+
+<p align="center"><sub>Podcasts — click to view full size.</sub></p>
 
 ### Music throughout your home
 
@@ -102,6 +159,12 @@ Play audio CDs directly or rip them to ten supported formats. Choose careful or 
 - Use **Phone Remote** to control playback, search and queue tracks from a phone's browser, connected via QR code without a separate app.
 - **Send to Device** copies music to MTP phones, memory cards, USB drives, folders or a phone browser over Wi-Fi, with optional conversion, artwork, lyrics and playlists.
 - Play another TuxMusic library over the network and discover/connect SMB and NFS shares from inside the application.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ObsidianRiftStudios/TuxMusic-releases/main/screenshots/casting.png"><img src="screenshots/casting.png" alt="Network playback and casting" width="480"></a>
+</p>
+
+<p align="center"><sub>Network playback and casting — click to view full size.</sub></p>
 
 ### Linux desktop integration
 
