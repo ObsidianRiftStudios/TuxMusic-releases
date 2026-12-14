@@ -9,6 +9,9 @@
 ![Rust](https://img.shields.io/badge/Written%20in-Rust-orange?logo=rust&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Linux-blue?logo=linux&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-13-A81D33?logo=debian&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-26.04-E95420?logo=ubuntu&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-45-51A2DA?logo=fedora&logoColor=white)
+![Arch](https://img.shields.io/badge/Arch-rolling-1793D1?logo=archlinux&logoColor=white)
 ![License](https://img.shields.io/badge/License-Free%20for%20personal%20use-green)
 ![Downloads](https://img.shields.io/github/downloads/ObsidianRiftStudios/TuxMusic-releases/total?label=Downloads)
 
@@ -182,25 +185,37 @@ tuxmusic --previous
 tuxmusic --stop
 ```
 
-## Download and installation
+# Download and installation
 
-TuxMusic 1.0.0 is the initial release. The Debian package targets Debian 13 and similar environments. Development and use have included KDE Plasma under Wayland on Debian 13; compatibility with other distributions and desktop environments has not been established here.
+Download the package for your system, and its `.sha256` file, from the [latest release](https://github.com/ObsidianRiftStudios/TuxMusic-releases/releases/latest).
 
-1. Visit the [GitHub Releases page](https://github.com/ObsidianRiftStudios/TuxMusic-releases/releases).
-2. Download the `.deb` package for version 1.0.0.
-3. Open a terminal in the download directory and install it using APT, substituting the actual downloaded filename below:
+| Your system | Package | Install with |
+|---|---|---|
+| Debian 13, Ubuntu 26.04 | `.deb` | `sudo apt install ./tuxmusic_*_amd64.deb` |
+| Fedora 45, Ultramarine 45 | `.rpm` | `sudo dnf install ./tuxmusic-*.x86_64.rpm` |
+| Arch, CachyOS, EndeavourOS | `.pkg.tar.zst` | `sudo pacman -U ./tuxmusic-*-x86_64.pkg.tar.zst` |
+
+All packages are for 64-bit x86 computers. Run the install command in the folder that holds the download.
+
+- **Fedora:** the package needs Fedora 45's system libraries and will not run on older releases.
+- **Arch-based systems:** update your system first. A distribution that trails behind Arch, such as Manjaro, may not yet have the libraries the package needs.
+- **Testing:** development has been on Debian 13 with KDE Plasma under Wayland. The Fedora and Arch packages are new and have had less testing.
+
+To check a download, run this in the same folder. Each file it checks should be reported as `OK`:
 
 ```bash
-sudo apt install ./<downloaded-package>.deb
+sha256sum -c tuxmusic*.sha256
 ```
 
-Launch TuxMusic from your desktop application menu or run `tuxmusic` in a terminal. Press `F1` to open the built-in help guide.
+Launch TuxMusic from your application menu or run `tuxmusic` in a terminal. It asks you to accept the license agreement the first time, unless you already accepted it while installing. Press `F1` for the built-in help.
 
-For additional codec support, optionally install FFmpeg:
+### FFmpeg (optional)
 
-```bash
-sudo apt install ffmpeg
-```
+With FFmpeg, TuxMusic plays more formats (such as WMA, WavPack, APE and DSD) and internet radio. It is not included in TuxMusic. It uses the FFmpeg on your computer, including one you built yourself.
+
+- **Debian, Ubuntu, and Fedora:** installing TuxMusic normally brings in FFmpeg. If it did not, run `sudo apt install ffmpeg` on Debian, or `sudo dnf install ffmpeg-free` on Fedora.
+- **Arch:** run `sudo pacman -S ffmpeg`.
+
 
 ## Privacy and online services
 
